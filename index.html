@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>หน้าแรก | Portfolio รัชฎาพร พัลวัล</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;700&display=swap" rel="stylesheet">
+<style>body{font-family:'IBM Plex Sans Thai',sans-serif}</style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+<header class="sticky top-0 z-40 bg-indigo-950 text-white shadow">
+ <nav class="max-w-6xl mx-auto flex flex-wrap items-center justify-between px-4 py-3">
+  <a href="index.html" class="font-bold text-lg">รัชฎาพร พัลวัล</a>
+  <button id="menuBtn" class="md:hidden px-2 text-2xl" aria-label="เปิดเมนู">☰</button>
+  <ul id="menu" class="hidden w-full md:w-auto md:flex flex-col md:flex-row gap-1 mt-3 md:mt-0">
+   <li><a href="index.html" class="block px-3 py-2 rounded-md bg-indigo-500 font-medium">หน้าแรก</a></li>
+   <li><a href="about.html" class="block px-3 py-2 rounded-md hover:bg-indigo-800">ประวัติ</a></li>
+   <li><a href="projects.html" class="block px-3 py-2 rounded-md hover:bg-indigo-800">ผลงาน</a></li>
+   <li><a href="activities.html" class="block px-3 py-2 rounded-md hover:bg-indigo-800">กิจกรรม/เกียรติบัตร</a></li>
+   <li><a href="contact.html" class="block px-3 py-2 rounded-md hover:bg-indigo-800">ติดต่อ</a></li>
+  </ul>
+ </nav>
+</header>
+<main>
+<section class="bg-gradient-to-br from-indigo-950 via-indigo-900 to-indigo-700 text-white">
+ <div class="max-w-6xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-10 items-center">
+  <div>
+   <p class="text-indigo-200">Portfolio สำหรับสมัครเข้ามหาวิทยาลัย</p>
+   <h1 class="text-4xl md:text-5xl font-bold mt-2 leading-tight">รัชฎาพร พัลวัล</h1>
+   <p class="mt-4 text-indigo-100">นักเรียนชั้นมัธยมศึกษาปีที่ 6 โรงเรียนสวนกุหลาบวิทยาลัย แผนการเรียนวิทย์-คณิต</p>
+   <p class="mt-2 text-lg font-medium">เป้าหมาย: คณะวิศวกรรมศาสตร์ สาขาวิศวกรรมคอมพิวเตอร์</p>
+   <p class="mt-4 text-indigo-100 max-w-md">ชอบแก้ปัญหาใกล้ตัวด้วยเทคโนโลยี และเชื่อว่าโครงงานเล็กๆ ที่ลงมือทำจริงสร้างการเปลี่ยนแปลงได้</p>
+   <div class="mt-8 flex flex-wrap gap-3">
+    <a href="projects.html" class="bg-white text-indigo-900 font-medium px-6 py-3 rounded-lg hover:bg-indigo-100">ดูผลงาน</a>
+    <a href="contact.html" class="border border-white px-6 py-3 rounded-lg hover:bg-indigo-800">ติดต่อฉัน</a>
+   </div>
+  </div>
+  <div class="flex justify-center">
+   <!-- [IMG-01] รูปโปรไฟล์หน้าแรก: เปลี่ยนเป็น images/profile.jpg -->
+<img src="images/Screenshot_20261123_143435_Gallery.jpg" alt="รูปโปรไฟล์ของนักเรียน" class="w-64 h-64 md:w-80 md:h-80 rounded-full object-cover border-4 border-indigo-300 shadow-xl">
+  </div>
+ </div>
+</section>
+<section class="max-w-6xl mx-auto px-4 pt-14">
+ <div class="flex items-end justify-between mb-6">
+  <h2 class="text-2xl font-bold text-indigo-950">ผลงานเด่น</h2>
+  <a href="projects.html" class="text-indigo-700 hover:underline">ดูผลงานทั้งหมด</a>
+ </div>
+ <div class="grid md:grid-cols-3 gap-6">
+  <article class="bg-white rounded-xl shadow overflow-hidden">
+   <!-- [IMG-02] ปกผลงานเด่นชิ้นที่ 1: เปลี่ยนเป็น images/project1.jpg -->
+<img src="images/Screenshot_20261123_143602_Gallery.jpg" alt="ระบบกรองน้ำจากวัสดุธรรมชาติ" class="w-full aspect-video object-cover">
+   <div class="p-5"><p class="text-sm text-indigo-600">โครงงานวิทยาศาสตร์</p><h3 class="font-bold mt-1">ระบบกรองน้ำจากวัสดุธรรมชาติ</h3><p class="text-sm text-slate-600 mt-2">ออกแบบเครื่องกรองน้ำจากกะลามะพร้าวและทรายละเอียด ทดสอบค่าความขุ่นก่อน-...</p></div>
+  </article>
+  <article class="bg-white rounded-xl shadow overflow-hidden">
+   <!-- [IMG-03] ปกผลงานเด่นชิ้นที่ 2: เปลี่ยนเป็น images/project2.jpg -->
+<img src="images/Screenshot_20261123_143621_Gallery.jpg" alt="แอปจดการบ้านสำหรับนักเรียน" class="w-full aspect-video object-cover">
+   <div class="p-5"><p class="text-sm text-indigo-600">โครงงานคอมพิวเตอร์</p><h3 class="font-bold mt-1">แอปจดการบ้านสำหรับนักเรียน</h3><p class="text-sm text-slate-600 mt-2">พัฒนาเว็บแอปแจ้งเตือนกำหนดส่งงานด้วย JavaScript มีเพื่อนในห้องทดลองใช้...</p></div>
+  </article>
+  <article class="bg-white rounded-xl shadow overflow-hidden">
+   <!-- [IMG-04] ปกผลงานเด่นชิ้นที่ 3: เปลี่ยนเป็น images/project3.jpg -->
+<img src="images/Screenshot_20261123_143815_Gallery.jpg" alt="โครงการธนาคารขยะรีไซเคิล" class="w-full aspect-video object-cover">
+   <div class="p-5"><p class="text-sm text-indigo-600">จิตอาสา</p><h3 class="font-bold mt-1">โครงการธนาคารขยะรีไซเคิล</h3><p class="text-sm text-slate-600 mt-2">ริเริ่มโครงการคัดแยกขยะในโรงเรียน เก็บขยะรีไซเคิลได้กว่า 400 กก. ใน 1 ...</p></div>
+  </article>
+ </div>
+</section>
+</main>
+<footer class="bg-indigo-950 text-indigo-200 mt-16">
+ <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between gap-4 text-sm">
+  <p>© 2026 รัชฎาพร พัลวัล · Student Portfolio สำหรับ TCAS รอบ 1</p>
+  <p>nattida.jaidee@example.com · 081-234-5678</p>
+ </div>
+</footer>
+<script>
+document.getElementById('menuBtn').onclick=()=>document.getElementById('menu').classList.toggle('hidden');
+document.querySelectorAll('img').forEach(i=>i.addEventListener('error',()=>{i.onerror=null;i.src='https://placehold.co/800x600/312e81/ffffff?text=Image'}));
+</script>
+</body>
+</html>

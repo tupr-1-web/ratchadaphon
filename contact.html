@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ติดต่อ | Portfolio ณัฐธิดา ใจดี</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;700&display=swap" rel="stylesheet">
+<style>body{font-family:'IBM Plex Sans Thai',sans-serif}</style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+<header class="sticky top-0 z-40 bg-indigo-950 text-white shadow">
+ <nav class="max-w-6xl mx-auto flex flex-wrap items-center justify-between px-4 py-3">
+  <a href="index.html" class="font-bold text-lg">ณัฐธิดา ใจดี</a>
+  <button id="menuBtn" class="md:hidden px-2 text-2xl" aria-label="เปิดเมนู">☰</button>
+  <ul id="menu" class="hidden w-full md:w-auto md:flex flex-col md:flex-row gap-1 mt-3 md:mt-0">
+   <li><a href="index.html" class="block px-3 py-2 rounded-md hover:bg-indigo-800">หน้าแรก</a></li>
+   <li><a href="about.html" class="block px-3 py-2 rounded-md hover:bg-indigo-800">ประวัติ</a></li>
+   <li><a href="projects.html" class="block px-3 py-2 rounded-md hover:bg-indigo-800">ผลงาน</a></li>
+   <li><a href="activities.html" class="block px-3 py-2 rounded-md hover:bg-indigo-800">กิจกรรม/เกียรติบัตร</a></li>
+   <li><a href="contact.html" class="block px-3 py-2 rounded-md bg-indigo-500 font-medium">ติดต่อ</a></li>
+  </ul>
+ </nav>
+</header>
+<main class="max-w-6xl mx-auto px-4 pt-12">
+ <h1 class="text-3xl font-bold text-indigo-950">ติดต่อฉัน</h1>
+ <div class="grid md:grid-cols-2 gap-10 mt-8">
+  <section class="space-y-4">
+   <ul class="space-y-3">
+    <li class="bg-white rounded-lg p-4 shadow-sm">📧 อีเมล: <a class="text-indigo-700" href="mailto:nattida.jaidee@example.com">nattida.jaidee@example.com</a></li>
+    <li class="bg-white rounded-lg p-4 shadow-sm">📞 โทรศัพท์: <a class="text-indigo-700" href="tel:0812345678">081-234-5678</a></li>
+    <li class="bg-white rounded-lg p-4 shadow-sm">💬 Line ID: nattida.ice</li>
+    <li class="bg-white rounded-lg p-4 shadow-sm">📷 Instagram: @nattida.ice</li>
+   </ul>
+   <div class="bg-white rounded-xl p-5 shadow-sm w-fit">
+    <!-- [IMG-23] รูป QR Code Line (ตัวอย่างสร้างจาก qrserver.com ไม่ใช่ Unsplash): เปลี่ยนเป็น images/qr-line.png -->
+    <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://line.me/ti/p/~nattida.ice" alt="QR Code Line" class="w-40 aspect-square object-cover">
+    <p class="text-sm text-slate-600 mt-2">สแกนเพื่อเพิ่มเพื่อนใน Line</p>
+   </div>
+  </section>
+  <section>
+   <form id="cf" class="bg-white rounded-xl shadow p-6 space-y-4">
+    <label class="block"><span class="font-medium">ชื่อ</span><input required type="text" class="mt-1 w-full border border-slate-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500"></label>
+    <label class="block"><span class="font-medium">อีเมล</span><input required type="email" class="mt-1 w-full border border-slate-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500"></label>
+    <label class="block"><span class="font-medium">ข้อความ</span><textarea required rows="5" class="mt-1 w-full border border-slate-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea></label>
+    <button class="bg-indigo-700 text-white px-6 py-3 rounded-lg hover:bg-indigo-800">ส่งข้อความ</button>
+    <p id="ok" class="hidden text-green-700">ส่งข้อความเรียบร้อยแล้ว ขอบคุณที่ติดต่อ</p>
+   </form>
+  </section>
+ </div>
+</main>
+<footer class="bg-indigo-950 text-indigo-200 mt-16">
+ <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between gap-4 text-sm">
+  <p>© 2026 ณัฐธิดา ใจดี · Student Portfolio สำหรับ TCAS รอบ 1</p>
+  <p>nattida.jaidee@example.com · 081-234-5678</p>
+ </div>
+</footer>
+<script>
+document.getElementById('menuBtn').onclick=()=>document.getElementById('menu').classList.toggle('hidden');
+document.querySelectorAll('img').forEach(i=>i.addEventListener('error',()=>{i.onerror=null;i.src='https://placehold.co/800x600/312e81/ffffff?text=Image'}));
+document.getElementById('cf').onsubmit=e=>{e.preventDefault();e.target.reset();document.getElementById('ok').classList.remove('hidden')};
+</script>
+</body>
+</html>
